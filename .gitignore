@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+beckend/__pycache__/
+
+# Ma'lumotlar bazasi (maxfiy/shaxsiy ma'lumot, kodga aloqasi yo'q)
+*.db
+beckend/*.db
+
+# Muhit sozlamalari
+.env
+
+# Docker
+*.log

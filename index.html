@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>zack — DevOps &amp; IoT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scanline" aria-hidden="true"></div>
+
+<nav class="topbar">
+  <span class="topbar-prompt">zack@portfolio</span>
+  <div class="topbar-links">
+    <a href="#about">whoami</a>
+    <a href="#projects">ls ~/projects</a>
+    <a href="#stack">cat stack.txt</a>
+    <a href="#contact">contact --send</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="term-window">
+      <div class="term-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="term-title">bash — 80x24</span>
+      </div>
+      <div class="term-body">
+        <p class="term-line"><span class="prompt">zack@portfolio</span><span class="colon">:~$</span> <span id="typed"></span><span class="cursor">▍</span></p>
+        <p class="term-out" id="typed-out"></p>
+      </div>
+    </div>
+
+    <h1 class="hero-title">Salom, men <span class="accent">Zack</span></h1>
+    <p class="hero-sub">Linux tizimlarini, konteynerlarni va mikrokontrollerlarni bir-biriga bog'layman.</p>
+  </div>
+</header>
+
+<main>
+
+  <section id="about" class="section">
+    <p class="eyebrow">$ whoami</p>
+    <h2>Men haqimda</h2>
+    <p class="lede">
+      Systemd service'lardan Docker konteynerlargacha, ESP32 sensorlardan Grafana dashboard'largacha —
+      qurilma va server orasidagi butun zanjirni o'zim quraman va boshqaraman.
+      Har bir loyiha — ishlab, qulab, tuzatib, yana ishga tushirilgan haqiqiy tajriba.
+    </p>
+  </section>
+
+  <section id="projects" class="section">
+    <p class="eyebrow">$ ls ~/projects --status</p>
+    <h2>Loyihalarim</h2>
+
+    <div class="unit-list">
+
+     <div class="unit-list" id="unit-list">
+  <p class="loading-msg">Loyihalar yuklanmoqda...</p>
+</div>
+
+  </section>
+
+  <section id="stack" class="section">
+    <p class="eyebrow">$ cat stack.txt</p>
+    <h2>Ishlatadigan texnologiyalarim</h2>
+    <ul class="stack-grid">
+      <li>Linux</li>
+      <li>systemd</li>
+      <li>Docker</li>
+      <li>Docker Compose</li>
+      <li>Python</li>
+      <li>Flask</li>
+      <li>ESP32 / Arduino</li>
+      <li>Prometheus</li>
+      <li>Grafana</li>
+      <li>Nginx</li>
+      <li>Git</li>
+      <li>Bash</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="section contact-section">
+    <p class="eyebrow">$ contact --send</p>
+    <h2>Bog'lanish</h2>
+    <p class="lede">Loyiha, hamkorlik yoki savol bo'yicha yozing — javob beraman.</p>
+   <form id="contact-form" class="contact-form">
+  <input type="text" id="cf-name" placeholder="Ismingiz" required>
+  <input type="email" id="cf-email" placeholder="Email manzilingiz" required>
+  <textarea id="cf-message" placeholder="Xabaringiz" rows="4" required></textarea>
+  <button type="submit" class="term-button">$ send --message</button>
+  <p id="cf-status" class="cf-status"></p>
+</form>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© 2026 Zack — uptime: rejalarim davomida</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
